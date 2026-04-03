@@ -1,0 +1,196 @@
+/* Theme: Perfect Blue (Mima's Mind) */
+
+* {
+    border: none;
+    border-radius: 0px;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 14px;
+    font-style: normal;
+    min-height: 0;
+}
+
+window#waybar {
+    background: rgba(11, 15, 22, 0.6); /* Fundo Oceano com transparência */
+    color: #e6e6e8;
+}
+
+/* Container Genérico dos Módulos */
+#custom-launcher,
+#networkmod,
+#windowmod,
+#mediamod,
+#audiomod,
+#clockmod,
+#battery,
+#custom-swaync {
+    background-color: #1d212e; /* Azul Escuro Secundário */
+    color: #e6e6e8;
+    margin: 6px 4px 6px 4px;
+    border-radius: 4px; /* Bordas mais afiadas para combinar com o anime */
+    border: 1px solid #2c354a; /* Borda sutil */
+}
+
+/* --- LAUNCHER (O Início) --- */
+#custom-launcher {
+    color: #0b0f16; /* Texto Escuro */
+    background-color: #e61c40; /* VERMELHO SANGUE */
+    padding: 0px 14px 0px 8px;
+    margin-left: 10px;
+    border: none;
+}
+
+/* --- WORKSPACES --- */
+#workspaces {
+    background: #1d212e;
+    margin: 6px 4px;
+    padding: 0px;
+    border-radius: 4px;
+    border: 1px solid #2c354a;
+}
+
+#workspaces button {
+    color: #4d6cb0; /* Azul das Flores (Inativo) */
+    padding: 5px;
+    transition: all 0.25s ease;
+}
+
+#workspaces button.active {
+    color: #e61c40; /* Vermelho Sangue (Ativo) */
+    background-color: rgba(230, 28, 64, 0.1); /* Brilho vermelho leve no fundo */
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+#workspaces button:hover {
+    background-color: #e61c40;
+    color: #0b0f16;
+    border-radius: 4px;
+}
+
+/* --- NETWORK --- */
+#networkmod {
+    background-color: #1d212e;
+    border-bottom: 2px solid #5ce4e6; /* Linha Ciano Neon (Peixes) */
+}
+
+#network {
+    color: #e6e6e8;
+    padding: 0px 10px;
+}
+
+#network.speed {
+    color: #5ce4e6;
+    background-color: transparent;
+    padding-left: 8px;
+}
+
+/* --- ACTIVE WINDOW --- */
+#windowmod {
+    background-color: #0b0f16; /* Mais escuro para foco */
+    border: 1px solid #e61c40; /* Borda fina vermelha */
+    padding: 0px 10px;
+}
+
+#window.title {
+    color: #e6e6e8;
+    background-color: transparent;
+    font-weight: bold;
+}
+
+/* --- TRAY --- */
+#tray {
+    margin: 5px 8px;
+    padding: 0px 5px;
+}
+#tray > .passive {
+    -gtk-icon-effect: dim;
+}
+#tray > .needs-attention {
+    -gtk-icon-effect: highlight;
+    background-color: #e61c40;
+}
+
+/* --- MEDIA PLAYER (Idol Persona) --- */
+#mediamod {
+    background-color: #1d212e;
+    border-bottom: 2px solid #cf4966; /* Rosa da Tiara */
+}
+
+#mpris.icon {
+    color: #cf4966; /* Ícone Rosa */
+    padding: 0px 12px 0px 8px;
+}
+
+#mpris.title {
+    color: #e6e6e8;
+    background-color: transparent;
+    padding: 0px 8px;
+}
+
+/* --- AUDIO --- */
+#audiomod {
+    background-color: #1d212e;
+    border-bottom: 2px solid #4d6cb0; /* Azul Flores */
+}
+
+#pulseaudio.icon {
+    color: #4d6cb0;
+    padding: 0px 12px 0px 10px;
+}
+
+#pulseaudio.volume {
+    color: #e6e6e8;
+    background-color: transparent;
+    padding-right: 8px;
+}
+
+/* --- CLOCK --- */
+#clockmod {
+    background-color: #1d212e;
+    border-bottom: 2px solid #f2d49c; /* Amarelo Pálido (Luz) */
+}
+
+#clock.icon {
+    color: #f2d49c;
+    padding: 0px 12px 0px 10px;
+}
+
+#clock.date {
+    color: #e6e6e8;
+    background-color: transparent;
+    padding-right: 8px;
+}
+
+/* --- NOTIFICATIONS / POWER --- */
+#custom-swaync {
+    color: #0b0f16;
+    background-color: #cfdaf1; /* Ciano Neon para destacar */
+    padding: 0px 14px 0px 8px;
+}
+
+/* --- BATTERY --- */
+#battery {
+    color: #5fb3a1; /* Verde Água */
+    background-color: #1d212e;
+    padding: 0px 10px;
+    margin: 6px 4px;
+    border-radius: 4px;
+}
+
+#battery.warning:not(.charging) {
+    background-color: #e61c40;
+    color: #0b0f16;
+    animation-name: blink;
+    animation-duration: 0.5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+/* --- EXTRAS --- */
+@keyframes blink {
+    to {
+        background-color: #ffffff;
+        color: #000000;
+    }
+}
